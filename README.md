@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Pavendran 👋
 
-<!--
-**Paven27/Paven27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+International Business graduate from Universiti Malaysia Perlis (UniMAP), Malaysia. My interests connect business research, AI-assisted workflows and accessible technology.
 
-Here are some ideas to get you started:
+## Background
+- Economic and policy research internship at SEDAR Institute
+- Marketing and customer-facing experience
+- AI learning through AWS Cendekiawan Malaysia and IBM SkillsBuild
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm exploring
+- AI output evaluation and evidence-based research
+- AI-assisted content creation and video workflows
+- Clear, accessible open-source documentation
+- Multilingual resources in English, Bahasa Melayu and Tamil
+
+## Open-source goals
+I'm beginning my open-source journey and interested in contributing through documentation, translation, testing and reproducible examples. I'm learning to work with AI-assisted coding tools rather than claiming independent software engineering expertise.
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/pavendran-murugaiya-b98b62420/)
