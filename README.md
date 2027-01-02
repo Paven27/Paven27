@@ -13,6 +13,10 @@ International Business graduate from Universiti Malaysia Perlis (UniMAP), Malays
 - Clear, accessible open-source documentation
 - Multilingual resources in English, Bahasa Melayu and Tamil
 
+## Projects
+
+- [AI Creator Toolkit](https://github.com/Paven27/ai-creator-toolkit): a small, MIT-licensed Python utility for checking subtitle formatting and timing, including multilingual subtitle workflows and intentional overlaps. It runs locally without paid APIs. Developed with AI assistance, with regression tests and documented limitations.
+
 ## Open-source goals
 I'm beginning my open-source journey and interested in contributing through documentation, translation, testing and reproducible examples. I'm learning to work with AI-assisted coding tools rather than claiming independent software engineering expertise.
 
